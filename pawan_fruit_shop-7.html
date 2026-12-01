@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123d24">
+<title>Pawan Fruit Shop | Fresh Every Day</title>
+<style>
+:root{--green:#123d24;--lime:#c9f36a;--cream:#fff9e9;--orange:#ff9c36}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:#172719}
+nav{display:flex;justify-content:space-between;align-items:center;padding:18px 7%;background:#123d24;color:white;position:sticky;top:0;z-index:5}
+.logo{font-weight:900;font-size:21px;letter-spacing:.4px}.logo span{color:var(--lime)}
+nav a{color:white;text-decoration:none;font-weight:700;margin-left:20px}
+.hero{min-height:590px;padding:75px 7%;display:flex;align-items:center;justify-content:space-between;gap:30px;overflow:hidden;position:relative;background:radial-gradient(circle at 78% 40%,#397b42 0,#1d542e 35%,#123d24 75%);color:white}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 40%,#ffffff0c 40.2%,transparent 40.6%);animation:shine 5s linear infinite}
+@keyframes shine{from{transform:translateX(-80%)}to{transform:translateX(80%)}}
+.kicker{color:var(--lime);font-weight:800;letter-spacing:3px;text-transform:uppercase}
+h1{font-size:clamp(44px,7vw,82px);line-height:.98;margin:18px 0;max-width:650px}.hero p{font-size:19px;line-height:1.6;color:#e2f0dc;max-width:500px}
+.btn{display:inline-block;margin-top:18px;padding:15px 24px;border-radius:40px;background:var(--lime);color:#17351f;text-decoration:none;font-weight:900;box-shadow:0 8px 24px #0003}
+.fruit-orbit{width:min(42vw,430px);height:min(42vw,430px);min-width:260px;min-height:260px;border-radius:50%;border:1px solid #ffffff44;display:grid;place-items:center;position:relative;background:radial-gradient(circle,#ffffff18,transparent 65%);animation:float 5s ease-in-out infinite}
+.bigfruit{font-size:clamp(120px,20vw,220px);filter:drop-shadow(0 22px 16px #0005);animation:bob 3s ease-in-out infinite}
+.orbit{position:absolute;font-size:48px;animation:spin 18s linear infinite;inset:0}
+.orbit span{position:absolute}.orbit span:nth-child(1){top:0;left:45%}.orbit span:nth-child(2){right:0;top:42%}.orbit span:nth-child(3){bottom:0;left:42%}.orbit span:nth-child(4){left:0;top:42%}
+@keyframes bob{50%{transform:translateY(-14px) rotate(4deg)}}@keyframes float{50%{transform:translateY(-12px)}}@keyframes spin{to{transform:rotate(360deg)}}
+.strip{background:var(--lime);padding:15px 0;overflow:hidden;white-space:nowrap;font-weight:900;color:#183b20;letter-spacing:2px}
+.strip div{display:inline-block;animation:marquee 22s linear infinite}@keyframes marquee{to{transform:translateX(-50%)}}
+section{padding:72px 7%}.section-head{text-align:center;margin-bottom:35px}.section-head small{color:#4f8a35;font-weight:900;letter-spacing:2px}.section-head h2{font-size:clamp(32px,5vw,48px);margin:10px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:18px}
+.card{background:white;border:1px solid #e8ecd9;border-radius:22px;padding:23px;text-align:center;box-shadow:0 8px 28px #193d1710;transition:.25s}
+.card:hover{transform:translateY(-7px);box-shadow:0 16px 35px #193d1722}
+.emoji{font-size:55px;display:block;margin-bottom:10px}.card h3{margin:7px 0;font-size:21px}.price{font-size:22px;font-weight:900;color:#367a2b}.unit{font-size:13px;color:#777;font-weight:600}
+.note{text-align:center;color:#6b765f;font-size:13px;margin-top:24px}
+.about{background:#eaf3dc;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+.about-art{background:#1b512d;border-radius:28px;min-height:270px;display:grid;place-items:center;font-size:120px}
+.about h2{font-size:40px;margin:8px 0}.about p{line-height:1.8;color:#52614e}
+.contact{background:#123d24;color:white;text-align:center}.contact h2{font-size:clamp(34px,5vw,50px);margin:10px}.contact p{color:#d8e9d3}.phone{display:inline-block;color:#123d24;background:var(--lime);font-size:24px;font-weight:900;padding:16px 25px;border-radius:40px;text-decoration:none;margin-top:15px}
+footer{background:#0b2b19;color:#c9d8c8;text-align:center;padding:20px;font-size:13px}
+@media(max-width:700px){nav{padding:15px 5%}nav a{margin-left:10px;font-size:13px}.hero{padding:65px 6%;flex-direction:column;text-align:center}.hero p{margin:auto}.fruit-orbit{width:270px;height:270px}.about{grid-template-columns:1fr}.about-art{min-height:200px}.about h2{font-size:32px}}
+</style>
+</head>
+<body>
+<nav><div class="logo">🍃 PAWAN <span>FRUIT SHOP</span></div><div><a href="#fruits">Fruits</a><a href="#contact">Contact</a></div></nav>
+<header class="hero">
+ <div><div class="kicker">Fresh • Juicy • Daily</div><h1>Goodness in<br>Every Bite.</h1><p>Fresh fruits, vibrant flavours and everyday freshness. Visit Pawan Fruit Shop for your favourite fruits at great starting prices.</p><a class="btn" href="#fruits">Explore Fresh Fruits ↓</a></div>
+ <div class="fruit-orbit"><div class="bigfruit">🍉</div><div class="orbit"><span>🍊</span><span>🍇</span><span>🍍</span><span>🍎</span></div></div>
+</header>
+<div class="strip"><div> &nbsp; 🍎 FRESH FRUITS &nbsp; • &nbsp; 🍌 DAILY FRESHNESS &nbsp; • &nbsp; 🍊 GREAT VALUE &nbsp; • &nbsp; 🍇 PAWAN FRUIT SHOP &nbsp; • &nbsp; 🍍 FRESH FRUITS &nbsp; • &nbsp; 🍌 DAILY FRESHNESS &nbsp; • &nbsp; 🍊 GREAT VALUE &nbsp; • &nbsp; 🍇 PAWAN FRUIT SHOP &nbsp; • &nbsp;</div></div>
+<section id="fruits"><div class="section-head"><small>OUR FRUIT COLLECTION</small><h2>Fresh Picks & Prices</h2><p>Choose your favourites from our fruit collection.</p></div>
+<div class="grid">
+<div class="card"><span class="emoji">🍎</span><h3>Apple</h3><div class="price">₹30 <span class="unit">/ ¼ kg starting</span></div></div>
+<div class="card"><span class="emoji">🍌</span><h3>Banana</h3><div class="price">₹40 <span class="unit">starting</span></div></div>
+<div class="card"><span class="emoji">🍊</span><h3>Orange</h3><div class="price">₹60 <span class="unit">/ kg</span></div></div>
+<div class="card"><span class="emoji">🍉</span><h3>Watermelon</h3><div class="price">₹30 <span class="unit">/ kg</span></div></div>
+<div class="card"><span class="emoji">🍍</span><h3>Pineapple</h3><div class="price">₹70 <span class="unit">/ piece</span></div></div>
+<div class="card"><span class="emoji">🥥</span><h3>Green Coconut</h3><div class="price">₹70 <span class="unit">/ piece</span></div></div>
+<div class="card"><span class="emoji">🥝</span><h3>Kiwi</h3><div class="price">₹100 <span class="unit">/ 3 pieces</span></div></div>
+<div class="card"><span class="emoji">🍇</span><h3>Grapes</h3><div class="price">₹90 <span class="unit">/ ¼ kg</span></div></div>
+<div class="card"><span class="emoji">🤎</span><h3>Sapodilla (Chikoo)</h3><div class="price">₹100 <span class="unit">/ kg</span></div></div>
+<div class="card"><span class="emoji">🍋</span><h3>Sweet Lemon (Mosambi)</h3><div class="price">₹70 <span class="unit">/ kg</span></div></div>
+<div class="card"><span class="emoji">🍐</span><h3>Guava</h3><div class="price">₹60 <span class="unit">/ kg</span></div></div>
+<div class="card"><span class="emoji">❤️</span><h3>Pomegranate</h3><div class="price">₹180 <span class="unit">/ kg</span></div></div>
+</div><div class="note">Prices are starting prices and may change depending on fruit size and availability.</div></section>
+<section class="about"><div class="about-art">🍎🍊🍇</div><div><small style="color:#4f8a35;font-weight:900;letter-spacing:2px">WELCOME TO PAWAN</small><h2>Freshness you can taste.</h2><p>At Pawan Fruit Shop, we bring a colourful variety of fruits for your everyday needs. From juicy seasonal favourites to refreshing fruit picks, there's something for everyone.</p><a class="btn" href="#contact">Get in Touch</a></div></section>
+<section class="contact" id="contact"><div class="kicker">WE'RE HERE FOR YOU</div><h2>Visit Pawan Fruit Shop</h2><p>For fruit orders and enquiries, call us today.</p><a class="phone" href="tel:+918999734128">☎ 8999734128</a></section>
+<footer>© 2026 Pawan Fruit Shop • Freshness in every bite 🍃</footer>
+</body></html>
